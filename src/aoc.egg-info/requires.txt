@@ -1,0 +1,5 @@
+torch>=2.0
+pytest~=7.4
+pyaml~=20.4
+einops~=0.7
+torchdeq==0.1
